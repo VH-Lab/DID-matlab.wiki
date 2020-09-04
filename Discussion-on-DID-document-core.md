@@ -73,7 +73,7 @@ and
 
 ## Representation of documents in Matlab / Python / other languages
 
-When loaded from the database, the DID_DOCUMENT type should be a data structure (or dictionary or struct) with the following fields:
+When loaded from the database, the DID_DOCUMENT type should be an object with a property of type data structure (or dictionary or struct) with the following fields:
 
 ```
 document_properties.
