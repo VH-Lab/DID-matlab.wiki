@@ -45,7 +45,7 @@ Documents are built from instructions in JSON files. Consider the following pair
 
 and
 
-> `{\
+> `{<br/>
 	"document_class": {\
 		"definition":						"$NDIDOCUMENTPATH\/ndi_document_app.json",\
 		"validation":						"$NDISCHEMAPATH\/ndi_document_app_schema.json",\
