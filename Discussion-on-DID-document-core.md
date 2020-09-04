@@ -92,6 +92,10 @@ document_properties.
       class_version: 1
       superclasses(1).definition: '$DIDDOCUMENTPATH/did_document.json'
       superclasses(1).version: 1
+   depends_on.  % 0x1 structure
+      name: <no entry>
+      id: <no entry>
+      version: <no entry>
    app.
       name: 'ndi_app_spikeextractor'
       version: '6330a4f35cdce37b5b200d2b5c7cbea25ae356a9'
