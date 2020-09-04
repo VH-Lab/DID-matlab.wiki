@@ -25,7 +25,8 @@
 
 Documents are built from instructions in JSON files. Consider the following pair of files:
 
-> `{
+>```
+{
 	"document_class": {
 		"definition":						"$DIDDOCUMENTPATH\/base_document.json",
 		"validation":						"$DIDSCHEMAPATH\/base_document_schema.json",
@@ -41,11 +42,12 @@ Documents are built from instructions in JSON files. Consider the following pair
 		"type":							"",
 		"datestamp":						"2018-12-05T18:36:47.241Z",
 	}
-}`
+}
+```
 
 and
 
-```
+>```
 {
 	"document_class": {
 		"definition":						"$NDIDOCUMENTPATH\/ndi_document_app.json",
