@@ -108,7 +108,7 @@ document_properties.
 
 ## Adding to the database
 
-- The database itself takes a DID_document objects as inputs. `DID_document` classes can be created by JSON string that encodes the property structure of the database. The `DID_document` object class can take the `base`, `class`, and `depends_on` structures as defined by its API (JSON or alternate inputs).
+- The database itself takes `DID_document` objects as inputs. `DID_document` classes can be created by JSON string that encodes the property structure of the database. The `DID_document` object class can take the `base`, `class`, and `depends_on` structures as defined by its API (JSON or alternate inputs).
 
 ## Database Meta-behavior:
 
