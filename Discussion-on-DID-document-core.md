@@ -18,13 +18,11 @@
 | class.version | Version of this class definition | Version number | 
 | class.superclasses.definition | Array of NDI_definition_locations of definitions of the superclasses that comprise this document | Array of NDI_definition strings | |
 | class.superclasses.version | Array of versions of the superclasses that comprise this document | Array of version strings | |
+| Properties | JSON string with the other properties of the document | JSON string | Must have field class.property_list_name for this class and all super classes |
 
 
-Other field:
+## Document construction:
 
-| Property | description | comments |
-| --- | --- | --- |
-| Properties | JSON data with the other properties of the document | Must have field class.property_list_name for this class and all super classes |
 
 
 ## Meta-behavior:
