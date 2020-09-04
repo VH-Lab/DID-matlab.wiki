@@ -106,6 +106,10 @@ document_properties.
       interpreter_version: '9.8'  
 ```
 
+## Adding to the database
+
+- The database itself takes a JSON string that encodes the property structure of the database. The database can take the `base`, `class`, and `depends_on` structures as defined by its API (JSON or alternate inputs).
+
 ## Database Meta-behavior:
 
 - The database can be a single database (set of documents) or a list of databases. There can be a specific database that is "primary" or "in context", where documents are added, but searches propagate across the list to find all matches. 
