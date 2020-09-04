@@ -25,7 +25,7 @@
 
 Documents are built from instructions in JSON files. Consider the following pair of files:
 
->```
+```
 {
 	"document_class": {
 		"definition":						"$DIDDOCUMENTPATH\/base_document.json",
@@ -47,7 +47,7 @@ Documents are built from instructions in JSON files. Consider the following pair
 
 and
 
->```
+```
 {
 	"document_class": {
 		"definition":						"$NDIDOCUMENTPATH\/ndi_document_app.json",
