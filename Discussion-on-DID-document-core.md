@@ -4,20 +4,19 @@
 
 | Property | description | datatype | comments | 
 | --- | --- | --- | --- |
-| base.id | A globally unique identifier for the document | did_id/ndi_id | Once made, this never changes; even if version is updated. |
-| base.session_id | A globally unique identifier for the experimental session | did_id/ndi_id |  Once made, this never changes; even if version is updated. |
-| base.name | A string name for the user | ASCII string | Does not need to be unique. The id, session_id, and version confer uniqueness. (Some subtypes may have conditions for name uniqueness; for example, daq_systems must have a unique name. But this is not a database-level requirement.)|
-| base.type | A string name for the user | ASCII string | Does not need to be unique. |
-| base.datestamp | Time of document creation or modification (that is, it is updated when version is updated) | ISO-8601 date string, time zone must be UTC leap seconds | Human readable. | 
-| base.version | Version of database document | did_id/ndi_id | This probably needs to be an did_id/ndi_id to help with merging branches where 2 users have modified the same database entry (otherwise, might have two copies of "n+1" that need to be dealt with); did_id/ndi_ids sort by time alphabetically, so the time would be a means of differentiating them | 
-| depends_on | Lists all documents that this document "depends_on" | An array of structures with entries "name" and "ID" and "version" | Name is an internal reference for programs using the documents. "ID" and "version" uniquely identify the document that is depended on | 
-| class.definition | JSON_definition_location of the definition for this document | | |
-| class.validation | JSON_schema_location of the schema validation for this document | | |
-| class.name | Name of this document class | | 
-| class.property_list_name | String that describes the Property list that is provided by this class | JSON property name string |
-| class.version | Version of this class definition | Version number | 
-| class.superclasses| Array of definition and versions of superclasses | An array of structures with entries `definition` and 
-`version` | Contains the NDI_definition strings and versions of all superclasses| |
+| `base.id` | A globally unique identifier for the document | did_id/ndi_id | Once made, this never changes; even if version is updated. |
+| `base.session_id` | A globally unique identifier for the experimental session | did_id/ndi_id |  Once made, this never changes; even if version is updated. |
+| `base.name` | A string name for the user | ASCII string | Does not need to be unique. The id, session_id, and version confer uniqueness. (Some subtypes may have conditions for name uniqueness; for example, daq_systems must have a unique name. But this is not a database-level requirement.)|
+| `base.type` | A string name for the user | ASCII string | Does not need to be unique. |
+| `base.datestamp` | Time of document creation or modification (that is, it is updated when version is updated) | ISO-8601 date string, time zone must be UTC leap seconds | Human readable. | 
+| `base.version` | Version of database document | did_id/ndi_id | This probably needs to be an did_id/ndi_id to help with merging branches where 2 users have modified the same database entry (otherwise, might have two copies of "n+1" that need to be dealt with); did_id/ndi_ids sort by time alphabetically, so the time would be a means of differentiating them | 
+| `depends_on` | Lists all documents that this document "depends_on" | An array of structures with entries `name` and `ID` and `version` | Name is an internal reference for programs using the documents. "ID" and "version" uniquely identify the document that is depended on | 
+| `class.definition` | JSON_definition_location of the definition for this document | | |
+| `class.validation` | JSON_schema_location of the schema validation for this document | | |
+| `class.name` | Name of this document class | | 
+| `class.property_list_name` | String that describes the Property list that is provided by this class | JSON property name string |
+| `class.version` | Version of this class definition | Version number | 
+| `class.superclasses`| Array of definition and versions of superclasses | An array of structures with entries `definition` and `version` | Contains the NDI_definition strings and versions of all superclasses|
 | `class.superclasses.version` | Array of versions of the superclasses that comprise this document | Array of version strings | |
 | `properties` | JSON string with the other properties of the document | JSON string | Must have field class.property_list_name for this class and all super classes |
 
