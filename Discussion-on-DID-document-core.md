@@ -71,7 +71,38 @@ and
 }
 ```
 
-## Meta-behavior:
+## Representation of documents in Matlab / Python / other languages
+
+When loaded from the database, the DID_DOCUMENT type should be a data structure (or dictionary or struct) with the following fields:
+
+```
+document_properties.
+   base.
+      id: '412685ecea57f3f1_3fc78a4a58138ac0'
+      session_id: '4126855fc3f91b22_3fe305de4e869235'
+      name: 'manually_selected t00012'
+      type: ''
+      datestamp: '2020-09-04T14:59:05.478Z'
+      database_version: 1
+   class.
+      definition: '$NDIDOCUMENTPATH/ndi_document_app.json'
+      validation: '$NDISCHEMAPATH/ndi_document_app.json'
+      class_name: 'ndi_document_app'
+      property_list_name: 'spike_extraction_parameters'
+      class_version: 1
+      superclasses(1).definition: '$DIDDOCUMENTPATH/did_document.json'
+      superclasses(1).version: 1
+   app.
+      name: 'ndi_app_spikeextractor'
+      version: '6330a4f35cdce37b5b200d2b5c7cbea25ae356a9'
+      url: 'https://github.com/VH-Lab/NDI-matlab'
+      os: 'MACI64'
+      os_version: '10.14.6'
+      interpreter: 'MATLAB'
+      interpreter_version: '9.8'  
+```
+
+## Database Meta-behavior:
 
 - The database can be a single database (set of documents) or a list of databases. There can be a specific database that is "primary" or "in context", where documents are added, but searches propagate across the list to find all matches. 
 - Each database has a "commit" number; this can be "none" before committing starts or a unique identifier of a specific commit (did_id) or "latest".
