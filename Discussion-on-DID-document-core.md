@@ -117,7 +117,7 @@ The `did_id` or `ndi_id` is an ID constructed out of two 64-bit numbers expresse
 ## Database Meta-behavior:
 
 - One has one database open for "writing" at a time, where documents can be added or removed and databases committed. But the database can have additional databases connected for searches to propagate across the list to find all matches. 
-- Each database has a "commit" number; this can be "none" before committing starts or a unique identifier of a specific commit (did_id) or "latest".
+- Each database has a "commit" number; this can be "none" before committing starts or a unique identifier of a specific commit (`did_id`) or "latest".
 - If a document is deleted, its dependencies must be deleted, too. Once a database is "crystallized / committed", then deleting the document just removes it and all its dependent-documents from the current changes. (They won't show up in searches or document requests.)
 
 ## Discussion:
