@@ -112,19 +112,19 @@ The `did_id` or `ndi_id` is an ID constructed out of two 64-bit numbers expresse
 
 ## Core Functions
 
-###Adding documents
+### Adding documents
 
 - The database itself takes `DID_document` objects as inputs. `DID_document` classes can be created by JSON string that encodes the property structure of the database. The `DID_document` object class can take the `base`, `class`, and `depends_on` structures as defined by its API (JSON or alternate inputs).
 
-###Removing documents
+### Removing documents
 
 _add text here_
 
-###Searching
+### Searching
 
 _add text here about `ndi_query` or `did_query`_
 
-###Committing
+### Committing
 
 _add text here_
 
