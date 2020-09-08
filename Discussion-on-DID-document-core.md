@@ -106,6 +106,10 @@ document_properties.
       interpreter_version: '9.8'  
 ```
 
+## did_id / ndi_id
+
+The `did_id` or `ndi_id` is an ID constructed out of two 64-bit numbers expressed in hexidecimal with a '_' in between. It is built as `[num2hex(serial_date) '_' num2hex(rand) ]` in Matlab. Serial date is the date from January 0, 0000, in UTC leap time.
+
 ## Adding to the database
 
 - The database itself takes `DID_document` objects as inputs. `DID_document` classes can be created by JSON string that encodes the property structure of the database. The `DID_document` object class can take the `base`, `class`, and `depends_on` structures as defined by its API (JSON or alternate inputs).
