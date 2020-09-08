@@ -112,7 +112,7 @@ document_properties.
 
 ## Database Meta-behavior:
 
-- The database can be a single database (set of documents) or a list of databases. There can be a specific database that is "primary" or "in context", where documents are added, but searches propagate across the list to find all matches. 
+- One has one database open for "writing" at a time, where documents can be added or removed. But the database can have additional databases connected for searches to propagate across the list to find all matches. 
 - Each database has a "commit" number; this can be "none" before committing starts or a unique identifier of a specific commit (did_id) or "latest".
 - If a document is deleted, its dependencies must be deleted, too. Once a database is "crystallized / committed", then deleting the document just removes it and all its dependent-documents from the current changes. (They won't show up in searches or document requests.)
 
@@ -122,10 +122,3 @@ document_properties.
 - **When do we validate?**: On adding to the database? At another step, such as adding to an archive-level database?
 - **Dependencies**: How to handle situation where a document that another document depends on is updated to a new version? Probably: it just won't exist in the new commit.
 - **User-created documents**: If a user creates a document class and make a permissive validator, is there any concern that he/she could fill a database with something dangerous? Clearly, they could fill their own database with garbage, but could they fill other people's databases with garbage? I can't think of a way that they could. An archive could require that the document type and schema be part of a particular distribution.
-
-
-
-
-
-
-
