@@ -108,7 +108,7 @@ document_properties.
 
 ## did_id / ndi_id
 
-The `did_id` or `ndi_id` is an ID constructed out of two 64-bit numbers expressed in hexidecimal with a '_' in between. It is built as `[num2hex(serial_date) '_' num2hex(rand) ]` in Matlab. Serial date is the date from January 0, 0000, in UTC leap time.
+The `did_id` or `ndi_id` is an ID constructed out of two 64-bit numbers expressed in hexidecimal with a '_' in between. It is built as `[num2hex(serial_date) '_' num2hex(rand) ]` in Matlab. Serial date is the date from January 0, 0000, in UTC leap time. The integer part of the number is the number of days, while the fractional part is the fractional number of days elapsed.
 
 ## Core Functions
 
