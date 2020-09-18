@@ -16,8 +16,7 @@
 | `class.name` | Name of this document class | | 
 | `class.property_list_name` | String that describes the Property list that is provided by this class | JSON property name string |
 | `class.schema_version` | Version of this class definition (schema) | Version number | 
-| `class.superclasses`| Array of definition and versions of superclasses | An array of structures with entries `definition` and `version` | Contains the NDI_definition strings and versions of all superclasses|
-| `class.superclasses.version` | Array of versions of the superclasses that comprise this document | Array of version strings | |
+| `class.superclasses`| Array of definition and versions of superclasses | An array of structures with entries `definition` and `schema_version` | Contains the NDI_definition strings and schema versions of all superclasses|
 | `properties` | JSON string with the other properties of the document | JSON string | Must have field class.property_list_name for this class and all super classes |
 
 
