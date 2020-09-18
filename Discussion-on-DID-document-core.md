@@ -108,11 +108,14 @@ document_properties.
 ## did_id string
 
 The `did_id string` is an ID constructed out of two 64-bit numbers expressed in hexidecimal with a '_' in between. It is built as
+
 ```
 serial_date_number = convertTo(datetime('now','TimeZone','UTCLeapSeconds'),'datenum');
 random_number = rand + randi([-32727 32727],1);
 id = [num2hex(serial_date_number) '_' num2hex(random_number)];
-``` in Matlab. Serial date is the date from January 0, 0000, in UTC leap time. The integer part of the number is the number of days, while the fractional part is the fractional number of days elapsed.
+```
+
+ in Matlab. Serial date is the date from January 0, 0000, in UTC leap time. The integer part of the number is the number of days, while the fractional part is the fractional number of days elapsed.
 
 ## Core Functions
 
